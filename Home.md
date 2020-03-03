@@ -1,1 +1,1 @@
-Welcome to the Harman wiki!
+Welcome to the Harman Jine's wiki!
